@@ -1,33 +1,40 @@
-### Hi, I’m @drjele
+# Hi there, I'm Constantin Adrian Jeledintan (@drjele) 👋
 
-I’m a software engineer with 15+ years of experience in building scalable, clean, and maintainable systems. I’m passionate about clean code, architecture, and high-quality engineering practices.
+**Principal System Architect & B2B Consultant** with 15+ years of experience designing high-throughput distributed systems, fault-tolerant backend infrastructure, and leading high-performing engineering teams.
 
-### About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/constantin-adrian-jeledintan-76835949/)
+[![GitHub Org](https://img.shields.io/badge/GitHub-precision--soft-black?style=flat&logo=github)](https://github.com/precision-soft)
+[![Packagist](https://img.shields.io/badge/Packagist-precision--soft-orange?style=flat&logo=packagist)](https://packagist.org/packages/precision-soft/)
 
-- Experienced Team Leader with a background in both retail and hospitality tech ecosystems.
-- Strong focus on designing robust application architecture and improving developer experience.
-- Working daily with technologies such as PHP, Symfony, MySQL, Go (Golang), React, Kotlin, and Docker.
-- Continuously learning and refining my craft through modern engineering patterns and tooling.
-- LinkedIn: https://www.linkedin.com/in/constantin-adrian-jeledintan-76835949/
+---
 
-### Open-Source Work
+### 🚀 What I Do
 
-I actively contribute to and maintain several open-source packages focused on improving developer productivity, consistency, and code quality:
+* **System Architecture & Distributed Systems:** Event-Driven Architecture, Domain-Driven Design (DDD), async message pipelines, and high-concurrency microservices.
+* **Core Tech Stack:** Go (Golang), PHP 8 / Symfony 7, MySQL 8, Redis, RabbitMQ, DynamoDB, AWS, GCP, Docker, React / TypeScript.
+* **Engineering Excellence:** Mechanical quality enforcement (static analysis, CI/CD gates, strict semver), deterministic system behavior, and AI-assisted workflows (Claude / Claude Code).
+* **B2B Consulting:** Helping companies eliminate architectural ambiguity, decouple legacy monoliths, and scale high-throughput infrastructure.
 
-- Doctrine Extensions
-  - https://github.com/precision-soft/doctrine-type
-  - https://github.com/precision-soft/doctrine-utility
+---
 
-- Go Framework
-  - https://github.com/precision-soft/melody
+### 📦 Key Open-Source Projects (precision-soft)
 
-- Symfony Components & Bundles
-  - https://github.com/precision-soft/symfony-console
-  - https://github.com/precision-soft/symfony-doctrine-audit
-  - https://github.com/precision-soft/symfony-doctrine-encrypt
-  - https://github.com/precision-soft/symfony-json-form
-  - https://github.com/precision-soft/symfony-phpunit
+I author and maintain several open-source frameworks and tools focused on developer experience, security, and deterministic systems:
 
-### Collaboration
+#### **Go Ecosystem**
+* ⚡ [**Melody**](https://github.com/precision-soft/melody) – Symfony-inspired modular Go framework with built-in Dependency Injection and CLI orchestration.
+* 🔍 [**git-audit**](https://github.com/precision-soft/git-audit) – Go CLI tool for auditing release discipline and changelog consistency in CI/CD pipelines.
 
-I’m always open to collaborating on the open-source packages I maintain or on projects aligned with clean architecture, code quality, and backend engineering excellence.
+#### **Symfony & Doctrine Bundles**
+* 🔐 [**symfony-doctrine-encrypt**](https://github.com/precision-soft/symfony-doctrine-encrypt) – Production-grade field-level encryption with HMAC validation and key rotation.
+* 📜 [**symfony-doctrine-audit**](https://github.com/precision-soft/symfony-doctrine-audit) – Entity auditing and change tracking for Doctrine ORM.
+* 🛠️ [**symfony-console**](https://github.com/precision-soft/symfony-console) – Standardized execution templates for enterprise CLI tools.
+* 🧰 [**doctrine-utility**](https://github.com/precision-soft/doctrine-utility) & [**doctrine-type**](https://github.com/precision-soft/doctrine-type) – Advanced database abstractions and reusable ORM extensions.
+
+---
+
+### 🤝 Let's Connect & Collaborate
+
+* 💼 **B2B / Consulting:** Available for architectural leadership, system reviews, and technical management engagements via **Precision Software**.
+* 🌐 **LinkedIn:** [constantin-adrian-jeledintan](https://www.linkedin.com/in/constantin-adrian-jeledintan-76835949/)
+* 📧 **Email:** adrian.jeledintan@gmail.com
