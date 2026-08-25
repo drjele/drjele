@@ -1,4 +1,4 @@
-# Hi there, I'm Constantin Adrian Jeledintan (@drjele) 👋
+# Hi there, I'm Adrian Jeledintan (@drjele) 👋
 
 **Principal System Architect & B2B Consultant** with 15+ years of experience designing high-throughput distributed systems, fault-tolerant backend infrastructure, and leading high-performing engineering teams.
 
